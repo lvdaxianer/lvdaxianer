@@ -28,19 +28,18 @@ Focused on **LLM application engineering**: RAG, Agent Runtime, MCP tooling, and
 
 > The projects I'm actively investing in — stars, issues and PRs are welcome.
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| 智能知识飞轮 ⏳ | RSI (Recursive Self-Improvement) driven knowledge flywheel: knowledge is continuously distilled, verified and fed back — a system that gets smarter with use (in progress) | — |
-| [nexum-craft](https://github.com/lvdaxianer/nexum-craft) | Private AI Coding platform: a full delivery loop from requirement docs → PRD → OpenSpec → development → testing → deployment/acceptance | Vue 3 / Java |
-| [nexum-ai](https://github.com/lvdaxianer/nexum-ai) | Composable Agent Runtime: Coding Loop, Session, context compaction, permissions, Skill, Memory and MCP distilled into a UI-agnostic core; long-running tasks are observable and resumable | TypeScript |
-| [cmrm](https://github.com/lvdaxianer/cmrm) | Claude Model Registry Manager — manage and switch multi-model configurations in one place | TypeScript |
-| [iar](https://github.com/lvdaxianer/iar) | Intent Action Runtime — a standalone, embeddable and auditable intent-action runtime | TypeScript |
-| [RECALL](https://github.com/lvdaxianer/RECALL) | Lightweight local-first RAG engine with transparent retrieval and pluggable infrastructure | Python |
-| [AgentOps-Hub](https://github.com/lvdaxianer/AgentOps-Hub) | Role-driven multi-agent platform: planning & collaboration, Function Calling, run monitoring and state recovery | Python |
-| [dinghai](https://github.com/lvdaxianer/dinghai) | Java utility library: shared-state caching, common foundations and Spring Boot integration components | Java |
-| [affinity-route](https://github.com/lvdaxianer/affinity-route) | Java service discovery & client-side load balancing: affinity routing, weighted balancing, deterministic failover | Java |
-| [any2markdown](https://github.com/lvdaxianer/any2markdown) | Convert any file to Markdown — prepare corpus for knowledge bases / RAG | C |
-| [skills](https://github.com/lvdaxianer/skills) | A curated collection of AI Agent Skills | JavaScript |
+| Project | Description | Stack | Rating |
+| --- | --- | --- | --- |
+| [nexum-craft](https://github.com/lvdaxianer/nexum-craft) | Private AI Coding platform: a full delivery loop from requirement docs → PRD → OpenSpec → development → testing → deployment/acceptance, with a built-in RSI (Recursive Self-Improvement) knowledge flywheel that gets smarter with use 🌀 | Vue 3 / Java | ★★★★★ |
+| [nexum-ai](https://github.com/lvdaxianer/nexum-ai) | Composable Agent Runtime: Coding Loop, Session, context compaction, permissions, Skill, Memory and MCP distilled into a UI-agnostic core; long-running tasks are observable and resumable | TypeScript | ★★★★★ |
+| [cmrm](https://github.com/lvdaxianer/cmrm) | Claude Model Registry Manager — manage and switch multi-model configurations in one place | TypeScript | ★★★★★ |
+| [iar](https://github.com/lvdaxianer/iar) | Intent Action Runtime — a standalone, embeddable and auditable intent-action runtime | TypeScript | ★★★★☆ |
+| [RECALL](https://github.com/lvdaxianer/RECALL) | Lightweight local-first RAG engine with transparent retrieval and pluggable infrastructure | Python | ★★★★☆ |
+| [AgentOps-Hub](https://github.com/lvdaxianer/AgentOps-Hub) | Role-driven multi-agent platform: planning & collaboration, Function Calling, run monitoring and state recovery | Python | ★★★★☆ |
+| [dinghai](https://github.com/lvdaxianer/dinghai) | Java utility library: shared-state caching, common foundations and Spring Boot integration components | Java | ★★★★☆ |
+| [affinity-route](https://github.com/lvdaxianer/affinity-route) | Java service discovery & client-side load balancing: affinity routing, weighted balancing, deterministic failover | Java | ★★★★☆ |
+| [any2markdown](https://github.com/lvdaxianer/any2markdown) | Convert any file to Markdown — prepare corpus for knowledge bases / RAG | C | ★★★☆☆ |
+| [skills](https://github.com/lvdaxianer/skills) | A curated collection of AI Agent Skills | JavaScript | ★★★☆☆ |
 
 ## 🧰 Tech Stack
 
