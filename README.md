@@ -22,22 +22,19 @@
 
 ## 🚀 精选项目
 
-> 以下均为个人原创项目，欢迎 Star / Issue / PR。
+> 我在持续投入的主要项目，欢迎 Star / Issue / PR。
 
 | 项目 | 简介 | 技术 |
 | --- | --- | --- |
+| [nexum-ai](https://github.com/lvdaxianer/nexum-ai) | 可组合 Agent Runtime：Coding Loop、Session、上下文压缩、权限、Skill、Memory、MCP 等核心语义沉淀于 UI 无关的 Core，长任务可观测、可恢复 | TypeScript |
 | [cmrm](https://github.com/lvdaxianer/cmrm) | Claude 模型注册管理器，统一管理与切换多模型配置 | TypeScript |
 | [iar](https://github.com/lvdaxianer/iar) | Intent Action Runtime —— 独立、可嵌入、可审计的意图动作运行时 | TypeScript |
 | [RECALL](https://github.com/lvdaxianer/RECALL) | 轻量级本地优先 RAG 引擎，检索过程透明、基础设施可插拔 | Python |
-| [know-space](https://github.com/lvdaxianer/know-space) | 工作区优先的知识检索问答平台：文档解析、索引、流式回答、引用溯源 | Python |
 | [AgentOps-Hub](https://github.com/lvdaxianer/AgentOps-Hub) | 组织角色驱动的多 Agent 运行平台：规划协作、Function Calling、运行监控与状态恢复 | Python |
 | [dinghai](https://github.com/lvdaxianer/dinghai) | Java 工具库：共享状态缓存、通用基础能力与 Spring Boot 集成组件 | Java |
 | [affinity-route](https://github.com/lvdaxianer/affinity-route) | Java 服务发现与客户端负载均衡：亲和路由、加权均衡、确定性故障转移 | Java |
-| [DocLens](https://github.com/lvdaxianer/DocLens) | 基于 OCR 的文档解析服务（另有 [Java 版](https://github.com/lvdaxianer/DocLens-j)） | Python / Java |
-| [DocLint](https://github.com/lvdaxianer/DocLint) | 文档界的 linter：模板对齐、规则驱动的 Word 格式合规检查 | Python |
 | [any2markdown](https://github.com/lvdaxianer/any2markdown) | 任意文件转 Markdown，为知识库 / RAG 准备语料 | C |
-| [spring-boot-launcher](https://github.com/lvdaxianer/spring-boot-launcher) | Spring Boot 启动器脚手架 | Java |
-| [lvdaxianerplus-ai](https://github.com/lvdaxianer/lvdaxianerplus-ai) | 个人沉淀的各类 AI Agent Skills 合集 | TypeScript |
+| [skills](https://github.com/lvdaxianer/skills) | 个人沉淀的 AI Agent Skills 合集 | JavaScript |
 
 ## 🧰 技术栈
 
