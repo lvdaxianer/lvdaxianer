@@ -27,7 +27,7 @@
 | 项目 | 简介 | 技术 |
 | --- | --- | --- |
 | [nexum-ai](https://github.com/lvdaxianer/nexum-ai) | 可组合 Agent Runtime：Coding Loop、Session、上下文压缩、权限、Skill、Memory、MCP 等核心语义沉淀于 UI 无关的 Core，长任务可观测、可恢复 | TypeScript |
-| [nexum-craft](https://github.com/lvdaxianer/nexum-craft) | 云端一体化工作平台 | — |
+| [nexum-craft](https://github.com/lvdaxianer/nexum-craft) | 私有化 AI Coding 一体化平台：打通「需求材料 → PRD → OpenSpec → 开发 → 测试 → 部署/验收」交付闭环 | Vue 3 / Java |
 | [cmrm](https://github.com/lvdaxianer/cmrm) | Claude 模型注册管理器，统一管理与切换多模型配置 | TypeScript |
 | [iar](https://github.com/lvdaxianer/iar) | Intent Action Runtime —— 独立、可嵌入、可审计的意图动作运行时 | TypeScript |
 | [RECALL](https://github.com/lvdaxianer/RECALL) | 轻量级本地优先 RAG 引擎，检索过程透明、基础设施可插拔 | Python |
