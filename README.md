@@ -7,6 +7,7 @@
 Focused on **LLM application engineering**: RAG, Agent Runtime, MCP tooling, and reliable Java backend infrastructure.
 
 [![Blog](https://img.shields.io/badge/Blog-lvdaxianerplus.cc-blue?style=flat-square)](https://lvdaxianerplus.cc)
+[![Email](https://img.shields.io/badge/Email-lvdaxianer%40yeah.net-red?style=flat-square)](mailto:lvdaxianer@yeah.net)
 [![GitHub followers](https://img.shields.io/github/followers/lvdaxianer?style=flat-square)](https://github.com/lvdaxianer)
 
 **English** | [简体中文](README.zh-CN.md)

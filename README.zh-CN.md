@@ -7,6 +7,7 @@
 专注于 **LLM 应用工程化**：RAG、Agent Runtime、MCP 工具链，以及高可用的 Java 后端基础设施。
 
 [![Blog](https://img.shields.io/badge/Blog-lvdaxianerplus.cc-blue?style=flat-square)](https://lvdaxianerplus.cc)
+[![Email](https://img.shields.io/badge/Email-lvdaxianer%40yeah.net-red?style=flat-square)](mailto:lvdaxianer@yeah.net)
 [![GitHub followers](https://img.shields.io/github/followers/lvdaxianer?style=flat-square)](https://github.com/lvdaxianer)
 
 [English](README.md) | **简体中文**
