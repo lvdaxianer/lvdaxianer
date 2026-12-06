@@ -36,7 +36,7 @@
 | [iar](https://github.com/lvdaxianer/iar) | Intent Action Runtime —— 独立、可嵌入、可审计的意图动作运行时 | TypeScript | ★★★★☆ |
 | [RECALL](https://github.com/lvdaxianer/RECALL) | 轻量级本地优先 RAG 引擎，检索过程透明、基础设施可插拔 | Python | ★★★★☆ |
 | [AgentOps-Hub](https://github.com/lvdaxianer/AgentOps-Hub) | 组织角色驱动的多 Agent 运行平台：规划协作、Function Calling、运行监控与状态恢复 | Python | ★★★★☆ |
-| [dinghai](https://github.com/lvdaxianer/dinghai) | Java 工具库：共享状态缓存、通用基础能力与 Spring Boot 集成组件 | Java | ★★★★☆ |
+| [dinghai](https://github.com/lvdaxianer/dinghai) | Java 工具库：共享状态缓存、通用基础能力与 Spring Boot 集成组件 | Java | ★★★★★ |
 | [affinity-route](https://github.com/lvdaxianer/affinity-route) | Java 服务发现与客户端负载均衡：亲和路由、加权均衡、确定性故障转移 | Java | ★★★★☆ |
 | [any2markdown](https://github.com/lvdaxianer/any2markdown) | 任意文件转 Markdown，为知识库 / RAG 准备语料 | C | ★★★☆☆ |
 | [skills](https://github.com/lvdaxianer/skills) | 个人沉淀的 AI Agent Skills 合集 | JavaScript | ★★★☆☆ |
